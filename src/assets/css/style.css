@@ -121,6 +121,7 @@ img { max-width: 100%; height: auto; }
 .statnum { font-family: 'Lora', serif; font-size: 1.75rem; font-weight: 700; color: var(--primary); margin-bottom: 0.25rem; }
 .statlbl { font-size: 0.85rem; color: var(--text-secondary); }
 
+.cvsummary { margin-bottom: 2.5rem; font-size: 0.95rem; color: var(--text-secondary); }
 .cvsection { margin-bottom: 2.5rem; }
 .cvsection h2 { font-size: 1.3rem; margin-bottom: 1.25rem; padding-bottom: 0.5rem; border-bottom: 1px solid var(--border); }
 .cventry { margin-bottom: 1.5rem; padding-left: 1rem; border-left: 3px solid var(--primary); }
@@ -130,6 +131,12 @@ img { max-width: 100%; height: auto; }
 .cventrysubtitle { font-size: 0.95rem; color: var(--text-secondary); margin-bottom: 0.35rem; }
 .cventrysubtitle a { color: var(--primary); }
 .cventrybody { font-size: 0.9rem; color: var(--text-secondary); }
+.cventrybody ul, .cvlist { list-style: disc; margin-left: 1.25rem; font-size: 0.9rem; color: var(--text-secondary); }
+.cventrybody li, .cvlist li { margin-bottom: 0.4rem; }
+.cvskills { width: 100%; border-collapse: collapse; font-size: 0.9rem; color: var(--text-secondary); }
+.cvskills td { padding: 0.55rem 0; border-bottom: 1px solid var(--border); vertical-align: top; }
+.cvskills td:first-child { width: 12rem; padding-right: 1rem; font-weight: 600; color: var(--text); }
+.cvskills tr:last-child td { border-bottom: none; }
 
 .reposection { margin-bottom: 3rem; }
 .reposection h2 { font-size: 1.2rem; margin-bottom: 1.25rem; padding-bottom: 0.5rem; border-bottom: 1px solid var(--border); }
@@ -167,6 +174,8 @@ img { max-width: 100%; height: auto; }
   .pageheader h1 { font-size: 1.6rem; }
   .newsitem { flex-direction: column; gap: 0.35rem; }
   .newsdate { width: auto; }
+  .cvskills td:first-child { width: auto; display: block; padding-bottom: 0; border-bottom: none; }
+  .cvskills td:last-child { display: block; }
   .herotriptych { grid-template-columns: 1fr; grid-template-rows: auto auto auto; }
   .herotriptych img, .herovid { height: 200px; }
   .herovid video { height: 200px; }
